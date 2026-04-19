@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Midterm Exam - Student Portal</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<h1>Midterm Exam (Native JavaScript)</h1>
+		<p><strong>Instructions:</strong> Use <strong>native JavaScript</strong> only. Do not use jQuery.</p>
+
+		<section id="registrationView" style="display:block">
+			<h2>1. Student Registration</h2>
+			
+			<label>Full Name: <input type="text" id="studentName"></label>
+			<div id="studentNameError" class="errorMsg">Name is required.</div>
+
+			<label>Degree Program: <input type="text" id="degreeProgram" placeholder="e.g. BSIT"></label>
+			<div id="degreeError" class="errorMsg">Degree is required.</div>
+
+			<label>Student Email: <input type="email" id="regEmail"></label>
+			<div id="regEmailError" class="errorMsg">Valid email is required (must contain @).</div>
+
+			<label>Password (Min 8 chars): <input type="password" id="regPassword"></label>
+			<div id="regPasswordError" class="errorMsg">Password must be at least 8 characters.</div>
+
+			<button id="registerBtn">Create Account</button>
+		</section>
+
+		<section id="loginView" style="display:none">
+			<h2>2. Portal Login</h2>
+			<label>Student Email: <input type="email" id="loginEmail"></label>
+			<div id="loginEmailError" class="errorMsg">Incorrect Email.</div>
+
+			<label>Password: <input type="password" id="loginPassword"></label>
+			<div id="loginPasswordError" class="errorMsg">Incorrect Password.</div>
+
+			<button id="loginBtn">Log In</button>
+		</section>
+
+		<section id="dashboardView" style="display:none">
+			<h2>3. Student Dashboard</h2>
+
+			<div class="infoBox">
+				<h3>Selector Concepts Guide (WORKING DEMOS)</h3>
+				<ul>
+					<li><strong>✅ getElementById:</strong> <span id="demoGetElementById">[Click button to see]</span></li>
+					<li><strong>✅ getElementsByClassName:</strong> <span id="demoGetElementsByClassName">[Click button to see]</span></li>
+					<li><strong>✅ getElementsByTagName:</strong> <span id="demoGetElementsByTagName">[Click button to see]</span></li>
+					<li><strong>✅ querySelector:</strong> <span id="demoQuerySelector">[Click button to see]</span></li>
+					<li><strong>✅ querySelectorAll:</strong> <span id="demoQuerySelectorAll">[Click button to see]</span></li>
+				</ul>
+				<button id="demoSelectorsBtn" style="background:#881337; margin-top:10px;">🎯 Test All 5 Selectors</button>
+			</div>
+
+			<section id="idCardContainer">
+				<h3>DOM Manipulation: Virtual ID Card</h3>
+				<p>Student information injected below with dark blue text:</p>
+				<div id="virtualIdCard" class="idCard">
+					[Student Data goes here]
+				</div>
+			</section>
+
+			<section id="loopConsoleSection">
+				<h3>Console Loops Task</h3>
+				<p>Open Console (F12) to see triangle pattern and even numbers.</p>
+				<button id="runLoopsBtn">▶ Run Loops in Console</button>
+			</section>
+
+			<section id="scheduleToggleSection">
+				<h3>Event Handling: Toggle Schedule</h3>
+				<div id="scheduleDisplay" style="display: none; background: #e2e8f0; padding: 15px; border-left: 4px solid #475569; border-radius: 8px;">
+					<strong>Current Classes:</strong> Web Development, Networking, Database Management.
+				</div>
+				<button id="toggleScheduleBtn">View Schedule</button>
+			</section>
+
+			<section id="enrollmentChecker">
+				<h3>Conditional Logic: Enrollment Type</h3>
+				<label>Enter Total Credit Units (e.g., 9, 15, 21): <input type="number" id="creditUnits"></label>
+				<button id="checkStatusBtn">Check Status</button>
+				<div id="statusDisplay" style="margin-top: 10px; font-weight: bold; font-size: 1.1em;"></div>
+			</section>
+		</section>
+	</div>
+
+	<script src="app.js"></script>
+</body>
+</html>
