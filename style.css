@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #f8fafc;
+    color: #334155;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-top: 8px solid #881337;
+}
+
+h1, h2 {
+    color: #881337;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #0f172a;
+    margin: 15px 0 10px 0;
+}
+
+section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.error-msg {
+    color: #e11d48;
+    font-size: 0.85em;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #881337;
+    box-shadow: 0 0 0 2px rgba(136, 19, 55, 0.2);
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #0f172a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #334155;
+}
+
+.info-box {
+    background: #f1f5f9;
+    padding: 15px 20px;
+    border-left: 5px solid #0ea5e9;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.info-box ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.info-box li {
+    margin: 8px 0;
+}
+
+.id-card {
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    background: #f8fafc;
+    font-family: 'Arial', sans-serif;
+    font-size: 1.2em;
+    margin: 15px 0;
+    transition: all 0.3s;
+}
+
+#classSchedule {
+    transition: all 0.3s;
+}
